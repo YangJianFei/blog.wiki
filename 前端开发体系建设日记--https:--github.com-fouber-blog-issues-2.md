@@ -1,3 +1,4 @@
+## https://github.com/fouber/blog/issues/2
 Welcome to the blog wiki!
 前端开发体系建设日记
 
